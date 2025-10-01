@@ -9,13 +9,22 @@ const Header = () => {
       <div className="bg-[hsl(var(--primary))] text-primary-foreground">
         <div className="container flex h-10 items-center justify-between px-4 text-sm">
           <div className="flex items-center gap-4">
-            <a href="#" className="font-medium hover:underline">EVENTS</a>
-            <a href="#" className="font-medium hover:underline">PLUS</a>
+            <a href="#" className="font-medium hover:underline">
+              EVENTS
+            </a>
+            <a href="#" className="font-medium hover:underline">
+              PLUS
+            </a>
           </div>
           <div className="hidden md:flex items-center gap-2 font-medium">
-            <span>Get FREE Shipping & More with Craftly Plus Membership *</span>
+            <span>
+              Get FREE Shipping & More with MundoPrints Plus Membership *
+            </span>
           </div>
-          <a href="#" className="flex items-center gap-1 font-medium hover:underline">
+          <a
+            href="#"
+            className="flex items-center gap-1 font-medium hover:underline"
+          >
             <span>Learn More</span>
             <ChevronRight className="h-4 w-4" />
           </a>
@@ -27,10 +36,8 @@ const Header = () => {
         <div className="container flex h-16 items-center justify-between gap-4 px-4">
           {/* Logo */}
           <a href="/" className="flex items-center gap-2 shrink-0">
-            <div className="h-8 w-8 rounded-lg bg-hero-gradient" />
-            <span className="text-2xl font-bold bg-hero-gradient bg-clip-text text-transparent">
-              Craftly
-            </span>
+            <img src="/logo.png" alt="MundoPrints logo" className="h-8 w-8" />
+            <span className="text-2xl font-bold text-primary">MundoPrints</span>
           </a>
 
           {/* Search Bar */}
@@ -40,8 +47,8 @@ const Header = () => {
                 placeholder="Search for products or designs"
                 className="pl-4 pr-12 h-11 bg-secondary border-0 rounded-full"
               />
-              <Button 
-                size="icon" 
+              <Button
+                size="icon"
                 className="absolute right-1 top-1/2 -translate-y-1/2 h-9 w-9 rounded-full"
               >
                 <Search className="h-4 w-4" />
@@ -53,11 +60,9 @@ const Header = () => {
           {/* Actions */}
           <div className="flex items-center gap-2 shrink-0">
             <Button variant="ghost" className="hidden lg:flex">
-              Sell on Craftly
+              Sell on MundoPrints
             </Button>
-            <Button className="hidden md:flex">
-              Sign in
-            </Button>
+            <Button className="hidden md:flex">Sign in</Button>
             <Button variant="ghost" size="icon" className="relative">
               <ShoppingCart className="h-5 w-5" />
               <span className="absolute -top-1 -right-1 h-5 w-5 rounded-full bg-accent text-accent-foreground text-xs flex items-center justify-center font-semibold">

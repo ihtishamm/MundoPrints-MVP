@@ -34,7 +34,9 @@ const ProductGrid = ({ title, products }: ProductGridProps) => {
             >
               <CardContent className="p-0">
                 <div className="relative aspect-square overflow-hidden">
-                  <div className={`w-full h-full bg-gradient-to-br ${product.gradient} flex items-center justify-center text-6xl transition-transform duration-200 group-hover:scale-105`}>
+                  <div
+                    className={`w-full h-full bg-gradient-to-br ${product.gradient} flex items-center justify-center text-6xl transition-transform duration-200 group-hover:scale-105`}
+                  >
                     {product.emoji}
                   </div>
                   <button
@@ -45,8 +47,12 @@ const ProductGrid = ({ title, products }: ProductGridProps) => {
                   </button>
                 </div>
                 <div className="p-4 space-y-2">
-                  <h3 className="font-medium text-sm line-clamp-2">{product.title}</h3>
-                  <p className="text-lg font-bold text-primary">{product.price}</p>
+                  <h3 className="font-medium text-sm line-clamp-2">
+                    {product.title}
+                  </h3>
+                  <p className="text-lg font-bold text-primary">
+                    {product.price}
+                  </p>
                 </div>
               </CardContent>
             </Card>
